@@ -1,0 +1,40 @@
+{
+  "message": "List Aplikasi",
+  "data": {
+    "kategori": "Integrasi Layanan",
+    "id_app": "7",
+    "icon_url": "storage/icon_app/1677230670-Kp7rN.png",
+    "ilustrasi_url": "storage/ilustrasi_app/1677230670-wNetr.png",
+    "id_kat_app": "2",
+    "nama_app": "Simpatik Dukcapil",
+    "caption_app": "Simpatik Dukcapil",
+    "docroot": "[REDACTED]",
+    "serverport": "[REDACTED]",
+    "lang_fw": "Laravel",
+    "webserver": "apache2",
+    "keterangan": "Pelayanan Kelahiran dan Kematian Terintegrasi dengan Faskes (RS) dan BPJS Kesehatan",
+    "st_publish": "1",
+    "st_internal": "1",
+    "st_publik": "1",
+    "keywords": null,
+    "nm_st_publish": "Ya",
+    "nm_st_internal": "Ya",
+    "nm_st_publik": "Ya",
+    "url": "https://simpatik-dukcapil.jakarta.go.id/"
+  },
+  "data2": [
+    {
+      "id_faq": "68",
+      "id_kategori_faq": "84",
+      "tanya": "<p>Bagaimana cara pembuatan Akte Kematian?</p>",
+      "jawab": "<p></p><p>Pembuatan akte kematian bisa dilakukan di Suku Dinas Dukcapil dengan membawa persyaratan sebagai berikut :</p>a. Fotokopi surat kematian dari dokter atau kepala desa/lurah atau yang disebut dengan nama lain,<br>b. Fotocopy Kartu Keluarga yang meninggal dunia<br>c. FotoCopi KTP yang meninggal dunia.<br>d. Fotocopy KTP 2 Sanksi<p></p><p></p><p>Khusus untuk orang asing, pembuatan akte kematian bisa di lakukan di Dinas Dukcapil Provinsi DKI Jakarta</p><p></p>",
+      "status": "1",
+      "created_at": "2026-08-20T08:16:22.000000Z",
+      "created_by": "[REDACTED]",
+      "updated_at": "2026-08-24T04:24:40.000000Z",
+      "updated_by": "[REDACTED]",
+      "keywords": "Akta;Kematian;Akta Kematian;Simpatik Dukcapil;Kecamatan;Suku Dinas Dukcapil",
+      "kategori_faq": "PROSEDUR LAYANAN"
+    }
+  ]
+}
