@@ -1,0 +1,23 @@
+JAWARA - PRODUCTION LINKAGE ASSESSMENT
+Sumber: public production JavaScript bundle.
+Catatan: nilai client_secret tidak disalin ke artefak ini.
+
+===== Konfigurasi OAuth =====
+Produksi:
+- baseUrl: https://jawara-dukcapil.jakarta.go.id
+- backendUrl/ssoUrl: https://portal-dukcapil.jakarta.go.id
+- callbackUrl: https://jawara-dukcapil.jakarta.go.id?action=callback
+- client_id: 22
+- client_secret: [REDACTED]
+
+===== Alur authorize dan token =====
+Frontend membentuk /oauth/authorize dengan response_type=code. Dua alur callback mengirim authorization code ke /oauth/token dan menyertakan client_secret yang telah disunting.
+
+===== Pemeriksaan field metadata di bundle =====
+Dalam bundle yang diperiksa, field docroot, serverport, lang_fw, dan webserver tidak ditemukan sebagai referensi string.
+
+===== Field metadata dalam respons API =====
+Respons API aplikasi 7 dan 8 memuat metadata server/runtime. Nilai docroot dan serverport telah disunting dari salinan publik.
+
+===== Batasan =====
+Keaktifan/validitas client_secret belum diverifikasi. Tidak ada token exchange menggunakan nilai tersebut, tidak ada akses akun, dan tidak ada data produksi yang diubah.
