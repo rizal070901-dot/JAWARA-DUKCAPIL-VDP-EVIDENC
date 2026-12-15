@@ -1,0 +1,10 @@
+JAWARA DUKCAPIL - OAUTH TOKEN EXCHANGE LOCATIONS
+Bundle SHA256: c97b5fbe29ba6aedda593bc5f48a3e71d679eb5f787c2a81e77aad81a9eec1d3
+
+=== FLOW 1 ===
+Offset: 1035051
+... POST /oauth/token ... grant_type:"authorization_code",client_id:c,client_secret:[REDACTED],redirect_uri:l,code:t ...
+
+=== FLOW 2 ===
+Offset: 2889372
+... POST /oauth/token ... grant_type:"authorization_code",client_id:s,client_secret:[REDACTED],redirect_uri:a,code:t ...
