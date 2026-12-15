@@ -1,0 +1,37 @@
+JAWARA DUKCAPIL - ANONYMOUS DISCLOSURE EVIDENCE
+
+Target:
+https://portal-dukcapil.jakarta.go.id
+
+Endpoint:
+GET /api/v2/aplikasi/show/7
+GET /api/v2/aplikasi/show/8
+
+Authentication:
+Cookie: [REDACTED]
+Authorization: absent
+
+Observed responses:
+Application ID 7: HTTP 200
+Application ID 8: HTTP 200
+
+Repeated exposed fields:
+- docroot
+- serverport
+- lang_fw
+- webserver
+- FAQ created_by
+- FAQ updated_by
+
+FAQ records:
+- Application 7: FAQ ID 68
+- Application 8: FAQ ID 66
+
+Sensitive values are intentionally omitted from this summary.
+Original responses remain preserved separately.
+Redacted copies are available for safe review.
+
+Assessment:
+Unauthenticated information disclosure.
+Potential personal identifier exposure requires owner verification.
+No authentication bypass or modification of records was attempted.
