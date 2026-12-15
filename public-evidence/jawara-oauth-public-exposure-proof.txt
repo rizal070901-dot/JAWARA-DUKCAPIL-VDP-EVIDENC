@@ -1,0 +1,28 @@
+JAWARA DUKCAPIL - OAUTH PUBLIC BUNDLE EVIDENCE
+Bundle size: 2890504 bytes
+Bundle SHA256: c97b5fbe29ba6aedda593bc5f48a3e71d679eb5f787c2a81e77aad81a9eec1d3
+
+=== Konfigurasi client_secret =[REDACTED]
+Jumlah: 1
+Offset: 878506
+client_secret:"[REDACTED]"
+
+=== Pertukaran token pertama ===
+Jumlah: 2
+Offset: 1034808
+... POST /oauth/token ... grant_type:"authorization_code",client_id:c,client_secret:[REDACTED],redirect_uri:l,code:t ...
+
+=== Pertukaran token kedua ===
+Jumlah: 2
+Offset: 2889129
+... POST /oauth/token ... grant_type:"authorization_code",client_id:s,client_secret:[REDACTED],redirect_uri:a,code:t ...
+
+=== Authorization endpoint ===
+Jumlah: 1
+Offset: 1030541
+... /oauth/authorize?client_id=c&redirect_uri=l&response_type=code ...
+
+=== Konfigurasi hostname produksi ===
+Jumlah: 1
+Offset: 878998
+baseUrl:"https://jawara-dukcapil.jakarta.go.id",backendUrl:"https://portal-dukcapil.jakarta.go.id",callbackUrl:"https://jawara-dukcapil.jakarta.go.id?action=callback",ssoUrl:"https://portal-dukcapil.jakarta.go.id"
